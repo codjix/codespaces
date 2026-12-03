@@ -2,5 +2,10 @@
   "name": "debian-trixie",
   "image": "mcr.microsoft.com/devcontainers/base:trixie",
   "runArgs": ["--device=/dev/kvm"],
-  "privileged": true
+  "privileged": true,
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  }
 }
